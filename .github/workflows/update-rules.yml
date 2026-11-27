@@ -44,8 +44,8 @@ jobs:
       - name: Commit and push only if rule artifacts changed
         run: |
           set -euo pipefail
-          # Only trigger commit if actual rule files changed (ignore timestamp-only changes in audit-report.md)
-          if git diff --quiet -- AI-Geosite.arrs dist/anywhere/ dist/quantumult-x/ dist/sing-box/; then
+          # Only trigger commit if actual rule files changed or were newly created (ignore timestamp-only changes in audit-report.md)
+          if [ -z "$(git status --porcelain -- AI-Geosite.arrs dist/anywhere/ dist/quantumult-x/ dist/sing-box/)" ]; then
             echo "No rule changes detected; skipping commit."
             git checkout -- dist/audit-report.md || true
             exit 0
