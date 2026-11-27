@@ -1,0 +1,19 @@
+# 独立补充规则：高度耦合的生态基础设施统一出口
+# 原则：对高度耦合的服务生态（如 Google AI 与 Google 账户/API/静态资源、Grok 与 X 账户），
+# 优先统一代理出口以防止登录态、地区校验、OAuth2 与主业务出口分裂导致风控或泄露。
+# 语法：DOMAIN,<host> | DOMAIN-SUFFIX,<domain> | DOMAIN-KEYWORD,<keyword>
+
+# === Google 生态（Gemini / Antigravity / AI Studio / NotebookLM / Vertex AI / Google 账户） ===
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,google.dev
+DOMAIN-SUFFIX,withgoogle.com
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,ggpht.com
+
+# === X (Twitter) 生态（Grok 网页/账户认证及媒体资源耦合） ===
+DOMAIN-SUFFIX,x.com
+DOMAIN-SUFFIX,twimg.com

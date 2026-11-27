@@ -1,0 +1,50 @@
+# 独立补充规则：确有证据支持的上游遗漏、关联基础设施与品牌关键词
+# 原则：Recall First（防真实 IP / DNS / 出口地区泄露优先），不直接修改上游数据。
+# 语法：DOMAIN,<host> | DOMAIN-SUFFIX,<domain> | DOMAIN-KEYWORD,<keyword>
+
+# === 1. 上游遗漏的 AI 核心服务与 API 域名 ===
+# Manus 官方主域重定向 (manus.ai -> manus.im) 与官方 API 网关 (api.manus.ai)
+# 实证：v2fly/data/manus 仅含 manus.im 与 manuscdn.com，实测 api.manus.ai 为 APISIX 官方网关
+DOMAIN-SUFFIX,manus.ai
+
+# GitHub AI 域（geosite:github 中收录，category-ai-!cn 遗漏）
+DOMAIN-SUFFIX,github.ai
+
+# === 2. AI 服务认证、遥测、人机验证、灰度配置与桌面端更新关联域名 ===
+# Cloudflare Turnstile / 人机挑战（ChatGPT / Claude / Grok / Cursor 等登录强依赖，出口 IP 必须与主站一致）
+DOMAIN,challenges.cloudflare.com
+
+# OpenAI / Codex 官方防火墙白名单补充（认证 SSO、遥测上报）
+DOMAIN-SUFFIX,workos.com
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,rum.browser-intake-datadoghq.com
+
+# OpenAI / Anthropic / Cursor 功能开关与区域策略检测（Statsig）
+DOMAIN-SUFFIX,statsigapi.net
+DOMAIN-SUFFIX,featuregates.org
+
+# Cursor 官方防火墙文档声明的桌面客户端更新分发域名
+DOMAIN,download.todesktop.com
+
+# === 3. 筛选后的品牌关键词（高业务识别度，禁止 ai/api/cdn/auth 等泛化词） ===
+# 覆盖主站及动态子域/云托管域名（例如 chatgpt-async-webps-prod-*.webpubsub.azure.com）
+DOMAIN-KEYWORD,openai
+DOMAIN-KEYWORD,chatgpt
+DOMAIN-KEYWORD,claude
+DOMAIN-KEYWORD,anthropic
+DOMAIN-KEYWORD,gemini
+DOMAIN-KEYWORD,codex
+DOMAIN-KEYWORD,muse
+DOMAIN-KEYWORD,antigravity
+DOMAIN-KEYWORD,cursor
+DOMAIN-KEYWORD,openrouter
+DOMAIN-KEYWORD,manus
+DOMAIN-KEYWORD,perplexity
+DOMAIN-KEYWORD,deepmind
+DOMAIN-KEYWORD,grok
+DOMAIN-KEYWORD,windsurf
+DOMAIN-KEYWORD,aistudio
+DOMAIN-KEYWORD,notebooklm
+DOMAIN-KEYWORD,oaiusercontent
+DOMAIN-KEYWORD,oaistatic
+DOMAIN-KEYWORD,githubcopilot

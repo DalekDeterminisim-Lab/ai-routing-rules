@@ -1,0 +1,95 @@
+{
+  "core_upstream": {
+    "name": "category-ai-!cn",
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list",
+    "review_source": "https://github.com/v2fly/domain-list-community/tree/master/data"
+  },
+  "vendor_upstreams": [
+    {
+      "name": "openai",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.list"
+    },
+    {
+      "name": "anthropic",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.list"
+    },
+    {
+      "name": "google-gemini",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.list"
+    },
+    {
+      "name": "google-deepmind",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-deepmind.list"
+    },
+    {
+      "name": "cursor",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cursor.list"
+    },
+    {
+      "name": "manus",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/manus.list"
+    },
+    {
+      "name": "xai",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xai.list"
+    },
+    {
+      "name": "github-copilot",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github-copilot.list"
+    },
+    {
+      "name": "perplexity",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/perplexity.list"
+    },
+    {
+      "name": "poe",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/poe.list"
+    },
+    {
+      "name": "windsurf",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/windsurf.list"
+    },
+    {
+      "name": "huggingface",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/huggingface.list"
+    },
+    {
+      "name": "jetbrains-ai",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/jetbrains-ai.list"
+    },
+    {
+      "name": "elevenlabs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/elevenlabs.list"
+    },
+    {
+      "name": "groq",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/groq.list"
+    },
+    {
+      "name": "cerebras",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cerebras.list"
+    },
+    {
+      "name": "comfy",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/comfy.list"
+    },
+    {
+      "name": "youmind",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youmind.list"
+    },
+    {
+      "name": "bytedance-ai-!cn",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bytedance-ai-!cn.list"
+    }
+  ],
+  "cn_audit_baselines": [
+    {
+      "name": "geosite:cn",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list"
+    },
+    {
+      "name": "geosite:geolocation-cn",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-cn.list"
+    }
+  ]
+}
