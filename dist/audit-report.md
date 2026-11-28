@@ -1,6 +1,6 @@
 # AI-Geosite Rules Audit & Conversion Report
 
-- **Generated (UTC)**: `2026-11-27 05:05:19 UTC`
+- **Generated (UTC)**: `2026-11-28 11:44:20 UTC`
 - **Strategy**: Recall-First (防止真实公网 IP / DNS / 出口地区泄露优先)
 - **Core upstream (`category-ai-!cn`) raw entries**: `219`
 - **Vendor geosites merged additions (outside `category-ai-!cn`)**: `0`
