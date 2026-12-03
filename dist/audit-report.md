@@ -1,8 +1,8 @@
 # AI-Geosite Rules Audit & Conversion Report
 
-- **Generated (UTC)**: `2026-11-28 11:44:20 UTC`
+- **Generated (UTC)**: `2026-12-03 10:58:24 UTC`
 - **Strategy**: Recall-First (防止真实公网 IP / DNS / 出口地区泄露优先)
-- **Core upstream (`category-ai-!cn`) raw entries**: `219`
+- **Core upstream (`category-ai-!cn`) raw entries**: `223`
 - **Vendor geosites merged additions (outside `category-ai-!cn`)**: `0`
 - **Supplement rules loaded**: `supplement-ai.txt` (29), `supplement-ecosystem.txt` (11)
 
@@ -10,9 +10,9 @@
 
 | Client | File | Exact (`DOMAIN`/`HOST`) | Suffix | Keyword | Total |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Anywhere | `AI-Geosite.arrs` | 0 (promoted: 25) | 202 | 20 | 222 |
-| Quantumult X | `dist/quantumult-x/AI-Geosite.list` | 25 | 177 | 20 | 222 |
-| sing-box | `dist/sing-box/AI-Geosite.json` | 25 | 177 | 20 | 222 |
+| Anywhere | `AI-Geosite.arrs` | 0 (promoted: 25) | 206 | 20 | 226 |
+| Quantumult X | `dist/quantumult-x/AI-Geosite.list` | 25 | 181 | 20 | 226 |
+| sing-box | `dist/sing-box/AI-Geosite.json` | 25 | 181 | 20 | 226 |
 
 ## 2. Anywhere `.arrs` Semantic Promotion Record
 
@@ -111,7 +111,7 @@ Anywhere 原生 `.arrs` 协议（核实自 `NodePassProject/Anywhere` `RoutingRu
   - `muse` (50): `3zmuseum.com`, `53museum.org`, `artmuseumonline.org`, `bjartmuseum.com`, `bpmuseum.com` ... (+45 more)
   - `openai` (3): `openai-hub.com`, `openai.wf`, `openailab.com`
 
-### vs `geosite:geolocation-cn` (5452 domains)
+### vs `geosite:geolocation-cn` (5545 domains)
 
 - **Direct identical overlap (0)**: None
 - **CN domains under AI/Ecosystem suffixes (0)**: None

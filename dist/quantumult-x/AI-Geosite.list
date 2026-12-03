@@ -29,9 +29,11 @@ HOST,production-openaicom-storage.azureedge.net,AI
 HOST,rum.browser-intake-datadoghq.com,AI
 HOST,servd-anthropic-website.b-cdn.net,AI
 
-# Domain Suffix (177 rules)
+# Domain Suffix (181 rules)
 HOST-SUFFIX,agentclientprotocol.com,AI
+HOST-SUFFIX,ai.meta.com,AI
 HOST-SUFFIX,ai.studio,AI
+HOST-SUFFIX,aidemos.meta.com,AI
 HOST-SUFFIX,ant.dev,AI
 HOST-SUFFIX,anthropic.com,AI
 HOST-SUFFIX,anthropic.team,AI
@@ -142,6 +144,7 @@ HOST-SUFFIX,kiro.dev,AI
 HOST-SUFFIX,labs.google,AI
 HOST-SUFFIX,langchain.com,AI
 HOST-SUFFIX,liveperson.net,AI
+HOST-SUFFIX,llama.com,AI
 HOST-SUFFIX,lmstudio.ai,AI
 HOST-SUFFIX,lovart.ai,AI
 HOST-SUFFIX,lpsnmedia.net,AI
@@ -198,6 +201,7 @@ HOST-SUFFIX,tripo3d.ai,AI
 HOST-SUFFIX,turn.livekit.cloud,AI
 HOST-SUFFIX,twimg.com,AI
 HOST-SUFFIX,typesafe.ai,AI
+HOST-SUFFIX,vibes.ai,AI
 HOST-SUFFIX,windsurf.build,AI
 HOST-SUFFIX,windsurf.com,AI
 HOST-SUFFIX,withgoogle.com,AI

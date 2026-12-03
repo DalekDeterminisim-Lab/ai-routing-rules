@@ -6,9 +6,11 @@
 name = AI-Geosite
 routing = 0
 
-# Domain Suffix (202 rules, including 25 exact hosts promoted for Recall-First)
+# Domain Suffix (206 rules, including 25 exact hosts promoted for Recall-First)
 2, agentclientprotocol.com
+2, ai.meta.com
 2, ai.studio
+2, aidemos.meta.com
 2, ant.dev
 2, anthropic.com
 2, anthropic.team
@@ -128,6 +130,7 @@ routing = 0
 2, labs.google
 2, langchain.com
 2, liveperson.net
+2, llama.com
 2, lmstudio.ai
 2, lovart.ai
 2, lpsnmedia.net
@@ -200,6 +203,7 @@ routing = 0
 2, turn.livekit.cloud
 2, twimg.com
 2, typesafe.ai
+2, vibes.ai
 2, windsurf.build
 2, windsurf.com
 2, withgoogle.com
