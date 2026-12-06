@@ -1,8 +1,8 @@
 # AI-Geosite Rules Audit & Conversion Report
 
-- **Generated (UTC)**: `2026-12-03 10:58:24 UTC`
+- **Generated (UTC)**: `2026-12-06 12:12:05 UTC`
 - **Strategy**: Recall-First (防止真实公网 IP / DNS / 出口地区泄露优先)
-- **Core upstream (`category-ai-!cn`) raw entries**: `223`
+- **Core upstream (`category-ai-!cn`) raw entries**: `227`
 - **Vendor geosites merged additions (outside `category-ai-!cn`)**: `0`
 - **Supplement rules loaded**: `supplement-ai.txt` (29), `supplement-ecosystem.txt` (11)
 
@@ -10,9 +10,9 @@
 
 | Client | File | Exact (`DOMAIN`/`HOST`) | Suffix | Keyword | Total |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Anywhere | `AI-Geosite.arrs` | 0 (promoted: 25) | 206 | 20 | 226 |
-| Quantumult X | `dist/quantumult-x/AI-Geosite.list` | 25 | 181 | 20 | 226 |
-| sing-box | `dist/sing-box/AI-Geosite.json` | 25 | 181 | 20 | 226 |
+| Anywhere | `AI-Geosite.arrs` | 0 (promoted: 26) | 209 | 20 | 229 |
+| Quantumult X | `dist/quantumult-x/AI-Geosite.list` | 26 | 183 | 20 | 229 |
+| sing-box | `dist/sing-box/AI-Geosite.json` | 26 | 183 | 20 | 229 |
 
 ## 2. Anywhere `.arrs` Semantic Promotion Record
 
@@ -30,6 +30,7 @@ Anywhere 原生 `.arrs` 协议（核实自 `NodePassProject/Anywhere` `RoutingRu
 - `http-intake.logs.us5.datadoghq.com` (`DOMAIN` -> Anywhere `2, http-intake.logs.us5.datadoghq.com`)
 - `o1158394.ingest.us.sentry.io` (`DOMAIN` -> Anywhere `2, o1158394.ingest.us.sentry.io`)
 - `o207216.ingest.sentry.io` (`DOMAIN` -> Anywhere `2, o207216.ingest.sentry.io`)
+- `o207216.ingest.us.sentry.io` (`DOMAIN` -> Anywhere `2, o207216.ingest.us.sentry.io`)
 - `o33249.ingest.sentry.io` (`DOMAIN` -> Anywhere `2, o33249.ingest.sentry.io`)
 - `o33249.ingest.us.sentry.io` (`DOMAIN` -> Anywhere `2, o33249.ingest.us.sentry.io`)
 - `openai.qualtrics.com` (`DOMAIN` -> Anywhere `2, openai.qualtrics.com`)
@@ -111,7 +112,7 @@ Anywhere 原生 `.arrs` 协议（核实自 `NodePassProject/Anywhere` `RoutingRu
   - `muse` (50): `3zmuseum.com`, `53museum.org`, `artmuseumonline.org`, `bjartmuseum.com`, `bpmuseum.com` ... (+45 more)
   - `openai` (3): `openai-hub.com`, `openai.wf`, `openailab.com`
 
-### vs `geosite:geolocation-cn` (5545 domains)
+### vs `geosite:geolocation-cn` (5569 domains)
 
 - **Direct identical overlap (0)**: None
 - **CN domains under AI/Ecosystem suffixes (0)**: None
