@@ -6,7 +6,7 @@
 name = AI-Geosite
 routing = 0
 
-# Domain Suffix (209 rules, including 26 exact hosts promoted for Recall-First)
+# Domain Suffix (211 rules, including 26 exact hosts promoted for Recall-First)
 2, agentclientprotocol.com
 2, ai.meta.com
 2, ai.studio
@@ -190,6 +190,8 @@ routing = 0
 2, production-copilot-host-westus.webpubsub.azure.com
 2, production-openaicom-storage.azureedge.net
 2, qoder.com
+2, qwen.ai
+2, qwenlm.ai
 2, rum.browser-intake-datadoghq.com
 2, searchgpt.com
 2, servd-anthropic-website.b-cdn.net

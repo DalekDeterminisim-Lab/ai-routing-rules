@@ -30,7 +30,7 @@ HOST,production-openaicom-storage.azureedge.net,AI
 HOST,rum.browser-intake-datadoghq.com,AI
 HOST,servd-anthropic-website.b-cdn.net,AI
 
-# Domain Suffix (183 rules)
+# Domain Suffix (185 rules)
 HOST-SUFFIX,agentclientprotocol.com,AI
 HOST-SUFFIX,ai.meta.com,AI
 HOST-SUFFIX,ai.studio,AI
@@ -190,6 +190,8 @@ HOST-SUFFIX,poe.com,AI
 HOST-SUFFIX,poecdn.net,AI
 HOST-SUFFIX,pplx.ai,AI
 HOST-SUFFIX,qoder.com,AI
+HOST-SUFFIX,qwen.ai,AI
+HOST-SUFFIX,qwenlm.ai,AI
 HOST-SUFFIX,searchgpt.com,AI
 HOST-SUFFIX,sider.ai,AI
 HOST-SUFFIX,sora.com,AI

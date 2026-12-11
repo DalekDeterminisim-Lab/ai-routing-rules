@@ -1,8 +1,8 @@
 # AI-Geosite Rules Audit & Conversion Report
 
-- **Generated (UTC)**: `2026-12-06 12:12:05 UTC`
+- **Generated (UTC)**: `2026-12-11 19:50:16 UTC`
 - **Strategy**: Recall-First (防止真实公网 IP / DNS / 出口地区泄露优先)
-- **Core upstream (`category-ai-!cn`) raw entries**: `227`
+- **Core upstream (`category-ai-!cn`) raw entries**: `229`
 - **Vendor geosites merged additions (outside `category-ai-!cn`)**: `0`
 - **Supplement rules loaded**: `supplement-ai.txt` (29), `supplement-ecosystem.txt` (11)
 
@@ -10,9 +10,9 @@
 
 | Client | File | Exact (`DOMAIN`/`HOST`) | Suffix | Keyword | Total |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Anywhere | `AI-Geosite.arrs` | 0 (promoted: 26) | 209 | 20 | 229 |
-| Quantumult X | `dist/quantumult-x/AI-Geosite.list` | 26 | 183 | 20 | 229 |
-| sing-box | `dist/sing-box/AI-Geosite.json` | 26 | 183 | 20 | 229 |
+| Anywhere | `AI-Geosite.arrs` | 0 (promoted: 26) | 211 | 20 | 231 |
+| Quantumult X | `dist/quantumult-x/AI-Geosite.list` | 26 | 185 | 20 | 231 |
+| sing-box | `dist/sing-box/AI-Geosite.json` | 26 | 185 | 20 | 231 |
 
 ## 2. Anywhere `.arrs` Semantic Promotion Record
 
@@ -98,7 +98,7 @@ Anywhere 原生 `.arrs` 协议（核实自 `NodePassProject/Anywhere` `RoutingRu
 
 ### vs `geosite:cn` (110125 domains)
 
-- **Direct identical overlap (4)**: `kimi.ai`, `minimax.io`, `moonshot.ai`, `qoder.com`
+- **Direct identical overlap (6)**: `kimi.ai`, `minimax.io`, `moonshot.ai`, `qoder.com`, `qwen.ai`, `qwenlm.ai`
 - **CN domains under AI/Ecosystem suffixes (0)**: None
 - **AI domains under CN suffixes (0)**: None
 - **Brand keyword hits in CN baseline (acceptable Recall-First false positives)**:
@@ -112,7 +112,7 @@ Anywhere 原生 `.arrs` 协议（核实自 `NodePassProject/Anywhere` `RoutingRu
   - `muse` (50): `3zmuseum.com`, `53museum.org`, `artmuseumonline.org`, `bjartmuseum.com`, `bpmuseum.com` ... (+45 more)
   - `openai` (3): `openai-hub.com`, `openai.wf`, `openailab.com`
 
-### vs `geosite:geolocation-cn` (5569 domains)
+### vs `geosite:geolocation-cn` (5568 domains)
 
 - **Direct identical overlap (0)**: None
 - **CN domains under AI/Ecosystem suffixes (0)**: None
