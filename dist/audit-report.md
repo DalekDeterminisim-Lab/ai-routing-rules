@@ -1,8 +1,8 @@
 # AI-Geosite Rules Audit & Conversion Report
 
-- **Generated (UTC)**: `2026-12-11 19:50:16 UTC`
+- **Generated (UTC)**: `2026-12-16 14:35:52 UTC`
 - **Strategy**: Recall-First (防止真实公网 IP / DNS / 出口地区泄露优先)
-- **Core upstream (`category-ai-!cn`) raw entries**: `229`
+- **Core upstream (`category-ai-!cn`) raw entries**: `241`
 - **Vendor geosites merged additions (outside `category-ai-!cn`)**: `0`
 - **Supplement rules loaded**: `supplement-ai.txt` (29), `supplement-ecosystem.txt` (11)
 
@@ -10,15 +10,16 @@
 
 | Client | File | Exact (`DOMAIN`/`HOST`) | Suffix | Keyword | Total |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Anywhere | `AI-Geosite.arrs` | 0 (promoted: 26) | 211 | 20 | 231 |
-| Quantumult X | `dist/quantumult-x/AI-Geosite.list` | 26 | 185 | 20 | 231 |
-| sing-box | `dist/sing-box/AI-Geosite.json` | 26 | 185 | 20 | 231 |
+| Anywhere | `AI-Geosite.arrs` | 0 (promoted: 27) | 217 | 20 | 237 |
+| Quantumult X | `dist/quantumult-x/AI-Geosite.list` | 27 | 190 | 20 | 237 |
+| sing-box | `dist/sing-box/AI-Geosite.json` | 27 | 190 | 20 | 237 |
 
 ## 2. Anywhere `.arrs` Semantic Promotion Record
 
 Anywhere 原生 `.arrs` 协议（核实自 `NodePassProject/Anywhere` `RoutingRule.swift`）仅支持 4 种规则类型：`0` IPv4 CIDR、`1` IPv6 CIDR、`2` Domain Suffix、`3` Domain Keyword，不含 Exact Domain (`DOMAIN`)。
 在 **Recall-First（防泄露优先）** 策略下，以下未被父后缀覆盖的精确主机名在 Quantumult X (`HOST`) 与 sing-box (`domain`) 中保持精确匹配，在 Anywhere `.arrs` 中**显式提升为 Domain Suffix (`2, <host>`)** 以避免漏匹配和出口分裂，绝不静默丢弃或隐瞒：
 
+- `antigravity.static.usercontent.goog` (`DOMAIN` -> Anywhere `2, antigravity.static.usercontent.goog`)
 - `browser-intake-datadoghq.com` (`DOMAIN` -> Anywhere `2, browser-intake-datadoghq.com`)
 - `challenges.cloudflare.com` (`DOMAIN` -> Anywhere `2, challenges.cloudflare.com`)
 - `copilot-proxy.githubusercontent.com` (`DOMAIN` -> Anywhere `2, copilot-proxy.githubusercontent.com`)
@@ -48,8 +49,8 @@ Anywhere 原生 `.arrs` 协议（核实自 `NodePassProject/Anywhere` `RoutingRu
 
 ## 3. Redundancy Deduplication Summary
 
-- 子后缀被父后缀覆盖而去重：`21` 条
-- 精确域名被父后缀覆盖而去重：`16` 条
+- 子后缀被父后缀覆盖而去重：`22` 条
+- 精确域名被父后缀覆盖而去重：`21` 条
 
 ## 4. Critical AI Service Coverage Matrix (All 3 Engines)
 
@@ -112,7 +113,7 @@ Anywhere 原生 `.arrs` 协议（核实自 `NodePassProject/Anywhere` `RoutingRu
   - `muse` (50): `3zmuseum.com`, `53museum.org`, `artmuseumonline.org`, `bjartmuseum.com`, `bpmuseum.com` ... (+45 more)
   - `openai` (3): `openai-hub.com`, `openai.wf`, `openailab.com`
 
-### vs `geosite:geolocation-cn` (5568 domains)
+### vs `geosite:geolocation-cn` (5569 domains)
 
 - **Direct identical overlap (0)**: None
 - **CN domains under AI/Ecosystem suffixes (0)**: None

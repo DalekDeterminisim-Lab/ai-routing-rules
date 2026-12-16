@@ -2,7 +2,8 @@
 # Core upstream: MetaCubeX/meta-rules-dat geosite category-ai-!cn + vendor geosites
 # Tip: Use force-policy=<your-AI-policy> in [filter_remote] to override the default 'AI' policy tag.
 
-# Exact Host (26 rules)
+# Exact Host (27 rules)
+HOST,antigravity.static.usercontent.goog,AI
 HOST,browser-intake-datadoghq.com,AI
 HOST,challenges.cloudflare.com,AI
 HOST,copilot-proxy.githubusercontent.com,AI
@@ -30,7 +31,7 @@ HOST,production-openaicom-storage.azureedge.net,AI
 HOST,rum.browser-intake-datadoghq.com,AI
 HOST,servd-anthropic-website.b-cdn.net,AI
 
-# Domain Suffix (185 rules)
+# Domain Suffix (190 rules)
 HOST-SUFFIX,agentclientprotocol.com,AI
 HOST-SUFFIX,ai.meta.com,AI
 HOST-SUFFIX,ai.studio,AI
@@ -112,6 +113,7 @@ HOST-SUFFIX,envato.com,AI
 HOST-SUFFIX,envatousercontent.com,AI
 HOST-SUFFIX,featuregates.org,AI
 HOST-SUFFIX,flow.google,AI
+HOST-SUFFIX,g.ai,AI
 HOST-SUFFIX,gateway.ai.cloudflare.com,AI
 HOST-SUFFIX,gemini.google,AI
 HOST-SUFFIX,gemma.ai,AI
@@ -176,6 +178,7 @@ HOST-SUFFIX,opal.google,AI
 HOST-SUFFIX,openai.com,AI
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,AI
 HOST-SUFFIX,openai.org,AI
+HOST-SUFFIX,openaifoundation.org,AI
 HOST-SUFFIX,openaimerge.com,AI
 HOST-SUFFIX,openart.ai,AI
 HOST-SUFFIX,openclaw.ai,AI
@@ -191,6 +194,7 @@ HOST-SUFFIX,poecdn.net,AI
 HOST-SUFFIX,pplx.ai,AI
 HOST-SUFFIX,qoder.com,AI
 HOST-SUFFIX,qwen.ai,AI
+HOST-SUFFIX,qwen.com,AI
 HOST-SUFFIX,qwenlm.ai,AI
 HOST-SUFFIX,searchgpt.com,AI
 HOST-SUFFIX,sider.ai,AI
@@ -198,6 +202,7 @@ HOST-SUFFIX,sora.com,AI
 HOST-SUFFIX,spicywriter.com,AI
 HOST-SUFFIX,statsigapi.net,AI
 HOST-SUFFIX,syntx.ai,AI
+HOST-SUFFIX,tabbit.ai,AI
 HOST-SUFFIX,talkai.info,AI
 HOST-SUFFIX,tapnow.ai,AI
 HOST-SUFFIX,themeforest.net,AI
@@ -206,6 +211,7 @@ HOST-SUFFIX,tripo3d.ai,AI
 HOST-SUFFIX,turn.livekit.cloud,AI
 HOST-SUFFIX,twimg.com,AI
 HOST-SUFFIX,typesafe.ai,AI
+HOST-SUFFIX,undetectable.ai,AI
 HOST-SUFFIX,vibes.ai,AI
 HOST-SUFFIX,windsurf.build,AI
 HOST-SUFFIX,windsurf.com,AI

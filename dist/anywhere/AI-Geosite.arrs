@@ -6,7 +6,7 @@
 name = AI-Geosite
 routing = 0
 
-# Domain Suffix (211 rules, including 26 exact hosts promoted for Recall-First)
+# Domain Suffix (217 rules, including 27 exact hosts promoted for Recall-First)
 2, agentclientprotocol.com
 2, ai.meta.com
 2, ai.studio
@@ -16,6 +16,7 @@ routing = 0
 2, anthropic.team
 2, antigravity-unleash.goog
 2, antigravity.google
+2, antigravity.static.usercontent.goog
 2, antspace.dev
 2, anythingllm.com
 2, arena.ai
@@ -96,6 +97,7 @@ routing = 0
 2, envatousercontent.com
 2, featuregates.org
 2, flow.google
+2, g.ai
 2, gateway.ai.cloudflare.com
 2, gemini.google
 2, gemma.ai
@@ -172,6 +174,7 @@ routing = 0
 2, openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 2, openaicom.imgix.net
 2, openaicomproductionae4b.blob.core.windows.net
+2, openaifoundation.org
 2, openaimerge.com
 2, openart.ai
 2, openclaw.ai
@@ -191,6 +194,7 @@ routing = 0
 2, production-openaicom-storage.azureedge.net
 2, qoder.com
 2, qwen.ai
+2, qwen.com
 2, qwenlm.ai
 2, rum.browser-intake-datadoghq.com
 2, searchgpt.com
@@ -200,6 +204,7 @@ routing = 0
 2, spicywriter.com
 2, statsigapi.net
 2, syntx.ai
+2, tabbit.ai
 2, talkai.info
 2, tapnow.ai
 2, themeforest.net
@@ -208,6 +213,7 @@ routing = 0
 2, turn.livekit.cloud
 2, twimg.com
 2, typesafe.ai
+2, undetectable.ai
 2, vibes.ai
 2, windsurf.build
 2, windsurf.com

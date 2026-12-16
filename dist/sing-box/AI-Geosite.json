@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain": [
+        "antigravity.static.usercontent.goog",
         "browser-intake-datadoghq.com",
         "challenges.cloudflare.com",
         "copilot-proxy.githubusercontent.com",
@@ -112,6 +113,7 @@
         "envatousercontent.com",
         "featuregates.org",
         "flow.google",
+        "g.ai",
         "gateway.ai.cloudflare.com",
         "gemini.google",
         "gemma.ai",
@@ -176,6 +178,7 @@
         "openai.com",
         "openai.com.cdn.cloudflare.net",
         "openai.org",
+        "openaifoundation.org",
         "openaimerge.com",
         "openart.ai",
         "openclaw.ai",
@@ -191,6 +194,7 @@
         "pplx.ai",
         "qoder.com",
         "qwen.ai",
+        "qwen.com",
         "qwenlm.ai",
         "searchgpt.com",
         "sider.ai",
@@ -198,6 +202,7 @@
         "spicywriter.com",
         "statsigapi.net",
         "syntx.ai",
+        "tabbit.ai",
         "talkai.info",
         "tapnow.ai",
         "themeforest.net",
@@ -206,6 +211,7 @@
         "turn.livekit.cloud",
         "twimg.com",
         "typesafe.ai",
+        "undetectable.ai",
         "vibes.ai",
         "windsurf.build",
         "windsurf.com",
